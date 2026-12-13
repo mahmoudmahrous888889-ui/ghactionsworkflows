@@ -1,0 +1,12 @@
+name: first workflow
+on:
+  push:
+    branches:
+      - main
+jobs:
+  example-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print a welcome message
+        run: echo "welocme to the first github actions workflow"
+        
