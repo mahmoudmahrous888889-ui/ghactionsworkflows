@@ -9,4 +9,10 @@ jobs:
     steps:
       - name: print a welcome message
         run: echo "welocme to the first github actions workflow"
+      - name: checkout repositery
+        uses: actions/checkout@v6.1.0
+
+      - name: list a repo
+        run: ls -la
         
+               
